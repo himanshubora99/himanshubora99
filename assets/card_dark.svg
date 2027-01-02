@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" font-family="Consolas,Menlo,monospace" width="992px" height="395px" font-size="16px">
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Consolas,Menlo,monospace" width="1001px" height="395px" font-size="16px">
 <style>
 .key {fill: #ffa657;}
 .value {fill: #a5d6ff;}
@@ -7,7 +7,7 @@
 .cc {fill: #616e7f;}
 text, tspan {white-space: pre;}
 </style>
-<rect width="992px" height="395px" fill="#161b22" rx="15"/>
+<rect width="1001px" height="395px" fill="#161b22" rx="15"/>
 <text x="15" y="30" fill="#c9d1d9">
 <tspan x="15" y="30">                  )LoMokhbwL0(            </tspan>
 <tspan x="15" y="50">               :ZB$@%$$$$%8owqwU]         </tspan>
@@ -28,21 +28,21 @@ text, tspan {white-space: pre;}
 <tspan x="15" y="350">$$$$$$$$$$$$$$$$$@@k  b@8l  ,$%$$@$$@$$$$$</tspan>
 </text>
 <text x="420" y="30" fill="#c9d1d9">
-<tspan x="420" y="30">himanshu@github</tspan> ---------------------------------------------
+<tspan x="420" y="30">himanshu@github</tspan> ----------------------------------------------
 <tspan x="420" y="50" class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> .................... </tspan><tspan class="value">Windows</tspan>
-<tspan x="420" y="70" class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc"> ................ </tspan><tspan class="value">27 years, 11 months, 27 days</tspan>
+<tspan x="420" y="70" class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc"> ................ </tspan><tspan class="value">27 years, 11 months, 28 days</tspan>
 <tspan x="420" y="90" class="cc">. </tspan><tspan class="key">Location</tspan>:<tspan class="cc"> ............... </tspan><tspan class="value">India</tspan>
 <tspan x="420" y="110" class="cc">. </tspan><tspan class="key">Languages.Programming</tspan>:<tspan class="cc"> .... </tspan><tspan class="value">Dart, JavaScript</tspan>
 <tspan x="420" y="130" class="cc">. </tspan><tspan class="key">Framework</tspan>:<tspan class="cc"> ............ </tspan><tspan class="value">Flutter</tspan>
 <tspan x="420" y="150" class="cc">. </tspan><tspan class="key">Tools</tspan>:<tspan class="cc"> ................. </tspan><tspan class="value">VS Code, Android Studio, Git</tspan>
-<tspan x="420" y="190">- Contact</tspan> ---------------------------------------------------
+<tspan x="420" y="190">- Contact</tspan> ----------------------------------------------------
 <tspan x="420" y="210" class="cc">. </tspan><tspan class="key">Email</tspan>:<tspan class="cc"> ...... </tspan><tspan class="value">himanshubora98@gmail.com</tspan>
 <tspan x="420" y="230" class="cc">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="cc"> ........ </tspan><tspan class="value">himanshu-bora-5265a9185</tspan>
 <tspan x="420" y="250" class="cc">. </tspan><tspan class="key">Portfolio</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">himanshubora.com</tspan>
-<tspan x="420" y="290">- GitHub Stats</tspan> ----------------------------------------------
+<tspan x="420" y="290">- GitHub Stats</tspan> -----------------------------------------------
 <tspan x="420" y="310" class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc"> .... </tspan><tspan class="value">22</tspan> {<tspan class="key">Contributed</tspan>: <tspan class="value">22</tspan>}
 <tspan x="420" y="330" class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc"> .................. </tspan><tspan class="value">39</tspan>
-<tspan x="420" y="350" class="cc">. </tspan><tspan class="key">Lines of Code on GitHub</tspan>:<tspan class="cc">. </tspan><tspan class="value">200,981</tspan> ( <tspan class="add">193,131</tspan><tspan class="add">++</tspan>, <tspan class="delc">7,850</tspan><tspan class="delc">--</tspan> )
-<tspan x="420" y="370" class="cc">. </tspan><tspan class="key">Last Updated</tspan>:<tspan class="cc"> ............ </tspan><tspan class="value">2027-01-01 05:35 UTC</tspan>
+<tspan x="420" y="350" class="cc">. </tspan><tspan class="key">Lines of Code on GitHub</tspan>:<tspan class="cc">. </tspan><tspan class="value">295,099</tspan> ( <tspan class="add">284,147</tspan><tspan class="add">++</tspan>, <tspan class="delc">10,952</tspan><tspan class="delc">--</tspan> )
+<tspan x="420" y="370" class="cc">. </tspan><tspan class="key">Last Updated</tspan>:<tspan class="cc"> ............ </tspan><tspan class="value">2027-01-02 04:59 UTC</tspan>
 </text>
 </svg>
